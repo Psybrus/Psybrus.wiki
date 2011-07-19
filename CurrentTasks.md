@@ -3,6 +3,7 @@
 ## August 19th 2011
 
 ### Required
+* Base: Fix BcEvent pthread implementation. It's pathetically broken.
 * System: Callback system using BcDelegateCall to have callbacks performed on the main thread.
 * Graphics: Shader permutations generated from templates and user shader code.
 * Graphics: Shader templates for static mesh, skinned mesh, and 2D.
