@@ -5,6 +5,7 @@
 * Scripting: Improved APIs, and removal of old renderer bindings from previous Ludum Dare.
 * Graphics: Shader permutations generated from templates and user shader code.
 * Graphics: Shader templates for static mesh, skinned mesh, and 2D.
+* Scene: Spacial graph and scene visitor functionality (Have code lying round for this already)
 * Sound: Global & Emitter scoped automation parameters for sounds.
 * Game: Component and game object system.
 
