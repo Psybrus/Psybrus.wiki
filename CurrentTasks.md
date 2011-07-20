@@ -3,7 +3,7 @@
 ## August 19th 2011
 
 ### Required
-* System: Jobs blocked by mask need to be managed carefully to ensure execution order if locked to 1 worker.
+* System: Implement SysJobList to batch up multiple jobs which require specific execution order.
 * Graphics: Shader permutations generated from templates and user shader code.
 * Graphics: Shader templates for static mesh, skinned mesh, and 2D.
 * Scripting: Improved APIs, and removal of old renderer bindings from previous Ludum Dare.
