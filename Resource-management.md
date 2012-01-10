@@ -13,21 +13,13 @@ Instead of going into detail, examples for each resource supported will be liste
 ## Shader (vertex & fragment)
 `
 { 
-
 	"ScnShader" : {
-
 		"name"		: "default2d",
-
 		"shaders"	: {
-
 			"vertex" 	: "EngineContent/ShaderSource/diffuse.glslv",
-
 			"fragment" 	: "EngineContent/ShaderSource/diffuse.glslf"
-
 		}
-
 	}
-
 }
 `
 
