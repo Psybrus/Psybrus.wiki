@@ -10,18 +10,50 @@ The basic workflow is to create a JSON script to define a resource, and place th
 
 Instead of going into detail, examples for each resource supported will be listed (this will soon be taken over by a graphical interface for creating them):
 
-## Shader (vertex & fragment)
-`{
-`	"ScnShader" : {
-`		"name"		: "default2d",
-`		"shaders"	: {
-`			"vertex" 	: "EngineContent/ShaderSource/diffuse.glslv",
-`			"fragment" 	: "EngineContent/ShaderSource/diffuse.glslf"
-`		}
-`	}
-`}
+## Shader (ScnShader)
 
+`
+{
+	"ScnShader" : {
+		// Name of resource.
+		"name"		: "default2d",
 
+		// List of raw shaders to use.
+		"shaders"	: {
+			"vertex" 	: "EngineContent/ShaderSource/diffuse.glslv",
+			"fragment" 	: "EngineContent/ShaderSource/diffuse.glslf"
+		}
+	}
+}
+`
 
+## Material (ScnMaterial)
 
+`
+{ 
+	"ScnMaterial" : {
+		// Name of resource.
+		"name"		: "default",
 
+		// Shader resource.
+		"shader"	: "default.ScnShader",
+
+		// Texture resources.
+		"textures"	: {
+			"aDiffuseTex"			: "default.ScnTexture"
+		},
+
+		// State.
+		"state"		: {
+			"depth_write_enable" 		: 0,
+			"depth_test_enable" 		: 1,
+			"depth_test_compare" 		: "lessequal",
+			"depth_bias" 			: 0,
+			"alpha_test_enable" 		: 0,
+			"alpha_test_compare" 		: "never",
+			"alpha_test_threshold" 		: 0,
+			"blend_mode" 			: "blend"
+		}
+	}
+}
+`
