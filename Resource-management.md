@@ -11,6 +11,7 @@ The basic workflow is to create a JSON script to define a resource, and place th
 Instead of going into detail, examples for each resource supported will be listed (this will soon be taken over by a graphical interface for creating them):
 
 ## Shader (vertex & fragment)
+`
 { 
 	"ScnShader" : {
 		"name"		: "default2d",
@@ -20,7 +21,7 @@ Instead of going into detail, examples for each resource supported will be liste
 		}
 	}
 }
-
+`
 
 
 
