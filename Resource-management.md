@@ -10,7 +10,7 @@ The basic workflow is to create a JSON script to define a resource, and place th
 
 ## JSON Resource scripts
 
-Instead of going into detail, examples for each resource supported will be listed. They should be saved as "name.type", as show in the parenthesis. Reason for low detail is that this will be hidden behind a GUI at some point soon.
+Instead of going into detail, examples for each resource supported will be listed. They should be saved as "name.type", as show in the parenthesis. Examples are straight from the Ludum Dare 22 game that used this engine. Reason for low amount of documentation here is that this will be hidden behind a GUI at some point soon.
 
 > NOTE: The code formatting is a little broken, I need to fix this so copy from the first '{' to the last '}' outside of the blocks (yeah I'm a wiki noob)
 
@@ -45,6 +45,39 @@ Instead of going into detail, examples for each resource supported will be liste
 }
 `
 
+### Texture Atlas (bunny.ScnTextureAtlas)
+
+`
+{ 
+	"ScnTextureAtlas" : {
+		// Name of resource.
+		"name"		: "bunny",
+
+		// List of textures to atlas into 1.
+		"source"	: [
+			"GameContent/Source/rabbit_foot_front_0.png",
+			"GameContent/Source/rabbit_body.png",
+			"GameContent/Source/rabbit_ears.png",
+			"GameContent/Source/rabbit_head.png",
+			"GameContent/Source/rabbit_nose.png",
+			"GameContent/Source/rabbit_eyes.png",
+			"GameContent/Source/rabbit_foot_front_1.png",
+			"GameContent/Source/rabbit_foot_rear_0.png",
+			"GameContent/Source/rabbit_tail.png"
+		],
+		
+		// Should we convert this into a distance field? (OPTIONAL)
+		"distancefield" : false
+
+		// How many pixels to spread distance field out to. (OPTIONAL)
+		"spread" : 0
+
+		// Should we generate alpha for distance field calculation from intensity? (OPTIONAL)
+		"alphafromintensity" : false
+	}
+}
+
+`
 
 ### Material (default.ScnMaterial)
 
