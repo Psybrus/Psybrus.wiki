@@ -4,7 +4,7 @@
 
 CsCore is the core interface to the resource system, it provides the means for requesting a resource to be loaded from data `CsCore::pImpl()->requestResource`, creating resources in code `CsCore::pImpl()->createResource`, finding existing resources `CsCore::pImpl()->findResource`, and also importing from raw JSON resource scripts (server builds only) `CsCore::pImpl()->importResource`.
 
-The main interface methods in CsCore are templated, as they require the `CsResourceRef<>` wrapper to be used for reference counting of assets. This is only required when getting a resource from CsCore, and storing in objects in the game. It's safe to pass round raw pointers (CsResourceRef implicitly casts to a pointer), and is recommended to reduce the overhead of reference counting if not required.
+The main interface methods in CsCore are templated, as they require the `CsResourceRef<>` wrapper to be used for reference counting of assets. This is only required when getting a resource from CsCore, and storing in objects in the game. It's safe to pass round raw pointers (`CsResourceRef<>` implicitly casts to a pointer), and is recommended to reduce the overhead of reference counting if not required.
 
 The basic workflow is to create a JSON script to define a resource, and place this inside the "Dist/GameContent" folder. By running the ContentServer project with the working directory as "Dist", it will automatically scan for new content periodically, and reimport assets when they change (dependencies are also checked). This will pack them into the "Dist/PackedContent" folder (must exist, TODO automatically create folder, as well as "Dist/IntermediateContent") in a binary format ready for the game to load in and use.
 
