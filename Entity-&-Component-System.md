@@ -20,26 +20,26 @@ Certain components (ScnFontComponent & ScnModelComponent for example) will autom
 
 ### Basic example
 
-`{
-// First create the entity.
-ScnEntityRef Entity;
-if( CsCore::pImpl()->createResource( "CanvasEntity_0", Entity ) )
-{
-	GaExampleComponentRef ExampleComponent;
-	ScnCanvasComponentRef CanvasComponent;
-	ScnMaterialComponentRef MaterialComponent;
+`
+	// First create the entity.
+	ScnEntityRef Entity;
+	if( CsCore::pImpl()->createResource( "CanvasEntity_0", Entity ) )
+	{
+		GaExampleComponentRef ExampleComponent;
+		ScnCanvasComponentRef CanvasComponent;
+		ScnMaterialComponentRef MaterialComponent;
 
-	// Create component resources.
-	CsCore::pImpl()->createResource( BcName::INVALID, ExampleComponent );
-	CsCore::pImpl()->createResource( BcName::INVALID, MaterialComponent, ScnMaterial::Default, scnSPF_DEFAULT );
-	CsCore::pImpl()->createResource( BcName::INVALID, CanvasComponent, 8192, MaterialComponent );
+		// Create component resources.
+		CsCore::pImpl()->createResource( BcName::INVALID, ExampleComponent );
+		CsCore::pImpl()->createResource( BcName::INVALID, MaterialComponent, ScnMaterial::Default, scnSPF_DEFAULT );
+		CsCore::pImpl()->createResource( BcName::INVALID, CanvasComponent, 8192, MaterialComponent );
 
-	// Attach material and canvas component to entity.
-	Entity->attach( ExampleComponent );
-	Entity->attach( MaterialComponent );
-	Entity->attach( CanvasComponent );
+		// Attach material and canvas component to entity.
+		Entity->attach( ExampleComponent );
+		Entity->attach( MaterialComponent );
+		Entity->attach( CanvasComponent );
 
-	// Add entity to scene.
-	ScnCore::pImpl()->addEntity( Entity );
-}
-}`
+		// Add entity to scene.
+		ScnCore::pImpl()->addEntity( Entity );
+	}
+`
