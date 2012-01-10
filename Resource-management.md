@@ -20,7 +20,7 @@ This is the base class for all resources. It contains a lot of voodoo and black 
 
 ## CsResourceRef
 
-The class that was concocted to wrap up reference counting. It's not required that you know it's ins and outs, but it should probably be explained. It takes 2 template parameters: "Type", and "IsWeakRef". "Type" is required for the most part, and will force type checking on casting and assignment. "IsWeakRef" is not required to be used, as normal users can simply cast to a pointer, and that is all it is intended to wrap up for internal engine use. When implemented, this can allow for advanced debugging of "who references what?".
+The class that was concocted to wrap up reference counting of CsResource objects. It's not required that you know it's ins and outs, but it should probably be explained. It takes 2 template parameters: "Type", and "IsWeakRef". "Type" is required for the most part, and will force type checking on casting and assignment. "IsWeakRef" is not required to be used, as normal users can simply cast to a pointer, and that is all it is intended to wrap up for internal engine use. When implemented, this can allow for advanced debugging of "who references what?".
 
 ## JSON Resource scripts
 
