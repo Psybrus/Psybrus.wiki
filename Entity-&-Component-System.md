@@ -20,8 +20,6 @@ Certain components (ScnFontComponent & ScnModelComponent for example) will autom
 
 ### Basic example
 
-`
-
 	// First create the entity.
 	ScnEntityRef Entity;
 	if( CsCore::pImpl()->createResource( "CanvasEntity_0", Entity ) )
@@ -43,4 +41,3 @@ Certain components (ScnFontComponent & ScnModelComponent for example) will autom
 		// Add entity to scene.
 		ScnCore::pImpl()->addEntity( Entity );
 	}
-`
