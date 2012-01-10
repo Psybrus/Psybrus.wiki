@@ -1,0 +1,28 @@
+# Overview
+
+CsCore is the core interface to the resource system, it provides the means for requesting a resource to be loaded from data, creating resources in code, finding existing resources, and also importing from raw JSON resource scripts (server builds only).
+The main interface methods in CsCore are templated, as they require the CsResourceRef<> wrapper to be used for reference counting of assets. This is only required when getting a resource from CsCore, and storing in objects in the game. It's safe to pass round raw pointers, and recommended to reduce the overhead of reference counting if not required.
+The basic workflow is to create a JSON script to define a resource, and place this inside the "Dist/GameContent" folder. By running the ContentServer project with the working directory as "Dist", it will automatically scan for new content periodically, and reimport assets when they change (dependencies are also checked). This will pack them into the "Dist/PackedContent" folder (must exist, TODO automatically create folder, as well as "Dist/IntermediateContent") in a binary format ready for the game to load in and use.
+
+# JSON Resource scripts
+
+Instead of going into detail, examples for each resource supported will be listed (this will soon be taken over by a graphical interface for creating them):
+
+## Shader (vertex & fragment)
+`
+{ 
+	"ScnShader" : {
+
+		"name"		: "default2d",
+		"shaders"	: {
+			"vertex" 	: "EngineContent/ShaderSource/diffuse.glslv",
+			"fragment" 	: "EngineContent/ShaderSource/diffuse.glslf"
+		}
+	}
+}
+`
+
+
+
+
+
