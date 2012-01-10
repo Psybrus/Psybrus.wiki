@@ -10,7 +10,7 @@ The basic workflow is to create a JSON script to define a resource, and place th
 
 Instead of going into detail, examples for each resource supported will be listed (this will soon be taken over by a graphical interface for creating them):
 
-> NOTE: The code formatting is a little broken, I need to fix this so copy from the first '{' in each block.
+> NOTE: The code formatting is a little broken, I need to fix this so copy from the first '{' to the last '}' outside of the blocks (yeah I'm a wiki noob)
 
 ## Shader (ScnShader)
 
