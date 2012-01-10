@@ -109,3 +109,42 @@ Instead of going into detail, examples for each resource supported will be liste
 	}
 }
 `
+
+### Font (default.ScnFont)
+
+`
+{ 
+	"ScnFont" : {
+		// Resource name.
+		"name"		: "default",
+
+		// Source font (true type font)
+		"source"	: "EngineContent/FontSource/srgt6pack.ttf",
+
+		// Generate distance field atlas for font?
+		"distancefield"	: true,
+
+		// Nominal size per character (points I believe)
+		"nominalsize"	: 64,
+
+		// How many pixels to spread distance field out to.
+		"spread"	: 16
+	}
+}
+
+`
+
+### Sound (rabbithop3.ScnSound)
+
+`
+{ 
+	"ScnSound" : {
+		// Resource name.
+		"name"		: "rabbithop3",
+
+		// Source file.
+		"source"	: "GameContent/Source/rabbit_hop3.wav"
+	}
+}
+
+`
