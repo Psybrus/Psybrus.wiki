@@ -8,6 +8,12 @@ The main interface methods in CsCore are templated, as they require the CsResour
 
 The basic workflow is to create a JSON script to define a resource, and place this inside the "Dist/GameContent" folder. By running the ContentServer project with the working directory as "Dist", it will automatically scan for new content periodically, and reimport assets when they change (dependencies are also checked). This will pack them into the "Dist/PackedContent" folder (must exist, TODO automatically create folder, as well as "Dist/IntermediateContent") in a binary format ready for the game to load in and use.
 
+## Loading/Unloading
+
+When you wish to load a resource, you should be using "CsCore::pImpl()->requestResource" (See CsCore.h) to request a resource be loaded. This will either queue the load of a resource, or return an already existing instance of the resource. Due to the use of handles, the resource will be automatically unloaded when the last reference is lost. You don't have to do anything special for this, CsResourceRef<> will handle it, and every resource type has a "typedef CsResource<Whatever> WhateverRef;" in it's header to handle this. It is recommended that custom resources also do this too to maintain consistency.
+
+Because the resource handling is reference counted, you need to ensure that you don't hold unnecessary references, or have circular references - a small price to pay for consistent performance. A system for detecting where held references are is planned for debugging purposes for future implementations. There are better, but reference counting was chosen because there is no need to perform a global check on references - which can be a large performance hit if there are a large number of small resources loaded.
+
 ## JSON Resource scripts
 
 Instead of going into detail, examples for each resource supported will be listed. They should be saved as "name.type", as show in the parenthesis. Examples are straight from the Ludum Dare 22 game that used this engine. Reason for low amount of documentation here is that this will be hidden behind a GUI at some point soon.
