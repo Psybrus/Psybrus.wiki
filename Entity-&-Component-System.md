@@ -20,9 +20,7 @@ Certain components (ScnFontComponent & ScnModelComponent for example) will autom
 
 ### Basic example
 
-`
-
-
+` TITLE THING
 // First create the entity.
 ScnEntityRef Entity;
 if( CsCore::pImpl()->createResource( "CanvasEntity_0", Entity ) )
