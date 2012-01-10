@@ -17,7 +17,6 @@ Instead of going into detail, examples for each resource supported will be liste
 ### Shader (default2d.ScnShader)
 
 `
-
 {
 	"ScnShader" : {
 		// Name of resource.
