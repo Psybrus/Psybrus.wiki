@@ -28,7 +28,7 @@ Certain components (ScnFontComponent & ScnModelComponent for example) will autom
 		ScnCanvasComponentRef CanvasComponent;
 		ScnMaterialComponentRef MaterialComponent;
 
-		// Create component resources.
+		// Create component resources. (BcName::INVALID will autogenerate the names)
 		CsCore::pImpl()->createResource( BcName::INVALID, ExampleComponent );
 		CsCore::pImpl()->createResource( BcName::INVALID, MaterialComponent, ScnMaterial::Default, scnSPF_DEFAULT );
 		CsCore::pImpl()->createResource( BcName::INVALID, CanvasComponent, 8192, MaterialComponent );
