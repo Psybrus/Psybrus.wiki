@@ -14,6 +14,14 @@ When you wish to load a resource, you should be using `CsCore::pImpl()->requestR
 
 Because the resource handling is reference counted, you need to ensure that you don't hold unnecessary references, or have circular references - a small price to pay for consistent performance. A system for detecting where held references are is planned for debugging purposes for future implementations. There are better, but reference counting was chosen because there is no need to perform a global check on references - which can be a large performance hit if there are a large number of small resources loaded.
 
+## CsResource
+
+This is the base class for all resources. It contains a lot of voodoo and black magic to implement it's own RTTI mechanisms. This can be seen in CsResource.h. I won't go into much detail here unless requested.
+
+## CsResourceRef
+
+The class that was concocted to wrap up reference counting. It's not required that you know it's ins and outs, but it should probably be explained. It takes 2 template parameters: "Type", and "IsWeakRef". "Type" is required for the most part, and will force type checking on casting and assignment. "IsWeakRef" is not required to be used, as normal users can simply cast to a pointer, and that is all it is intended to wrap up for internal engine use. When implemented, this can allow for advanced debugging of "who references what?".
+
 ## JSON Resource scripts
 
 Instead of going into detail, examples for each resource supported will be listed. They should be saved as "name.type", as show in the parenthesis. Examples are straight from the Ludum Dare 22 game that used this engine. Reason for low amount of documentation here is that this will be hidden behind a GUI at some point soon.
