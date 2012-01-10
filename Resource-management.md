@@ -131,7 +131,6 @@ Instead of going into detail, examples for each resource supported will be liste
 		"spread"	: 16
 	}
 }
-
 `
 
 ### Sound (rabbithop3.ScnSound)
@@ -146,5 +145,4 @@ Instead of going into detail, examples for each resource supported will be liste
 		"source"	: "GameContent/Source/rabbit_hop3.wav"
 	}
 }
-
 `
