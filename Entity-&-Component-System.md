@@ -6,11 +6,11 @@ This system is designed for clean and efficient definition of game entities thro
 
 ScnEntity is something you create directly using CsCore::createResource (see CsCore.h). You can then create components to add to the entity. Such components include:
 
-- ScnCanvasComponent: A canvas for drawing and sorting 2D sprites, lines, and other 2D geometry easily and efficiently.
-- ScnFontComponent: A child of ScnFont, used to render fonts to an ScnCanvasComponent.
-- ScnMaterialComponent: A child of ScnMaterial, used to allow multiple instances of the same material to be used on different rendering components (ScnCanvasComponent, ScnModelComponent, etc).
-- ScnModelComponent: A child on ScnModel, used to render multiple instances of the same ScnModel.
-- ScnViewComponent: Used to define a view in which the scene is rendered. Effectively the camera, and can also have ScnRenderTarget resources attached to it (WIP).
+- ScnCanvasComponent: A canvas for drawing and sorting 2D sprites, lines, and other 2D geometry easily and efficiently. Limited support for batching of sprite (layer dependant).
+- ScnFontComponent: A child of ScnFont, used to render fonts to an ScnCanvasComponent. Batches to 1 draw call per render call.
+- ScnMaterialComponent: A child of ScnMaterial, used to allow multiple instances of the same material to be used on different rendering components (ScnCanvasComponent, ScnModelComponent, etc). May internally update shader parameters.
+- ScnModelComponent: A child on ScnModel, used to render multiple instances of the same ScnModel. Will update ScnMaterialComponent parameters as it requires.
+- ScnViewComponent: Used to define a view in which the scene is rendered. Effectively the camera, and can also have ScnRenderTarget resources attached to it (WIP). Registers itself with the scene when added to an entity that is part of the scene.
 
 Most game logic should be derived from ScnComponent and attached to an ScnEntity. You choose the order in which to attach, but remember that ScnEntity's transform may be taken by subsequent component update stages, so choose the order wisely.
 
