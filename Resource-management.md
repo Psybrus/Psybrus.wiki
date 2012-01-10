@@ -8,7 +8,7 @@ The basic workflow is to create a JSON script to define a resource, and place th
 
 # JSON Resource scripts
 
-Instead of going into detail, examples for each resource supported will be listed (this will soon be taken over by a graphical interface for creating them):
+Instead of going into detail, examples for each resource supported will be listed. They should be saved as "name.type", as show in the parenthesis. Reason for low detail is that this will be hidden behind a GUI at some point soon.
 
 > NOTE: The code formatting is a little broken, I need to fix this so copy from the first '{' to the last '}' outside of the blocks (yeah I'm a wiki noob)
 
