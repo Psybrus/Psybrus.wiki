@@ -12,7 +12,7 @@ Instead of going into detail, examples for each resource supported will be liste
 
 > NOTE: The code formatting is a little broken, I need to fix this so copy from the first '{' to the last '}' outside of the blocks (yeah I'm a wiki noob)
 
-## Shader (ScnShader)
+## Shader (default2d.ScnShader)
 
 `
 {
@@ -29,7 +29,7 @@ Instead of going into detail, examples for each resource supported will be liste
 }
 `
 
-## Texture (ScnTexture)
+## Texture (default.ScnTexture)
 `
 { 
 	"ScnTexture" : {
@@ -43,7 +43,7 @@ Instead of going into detail, examples for each resource supported will be liste
 `
 
 
-## Material (ScnMaterial)
+## Material (default.ScnMaterial)
 
 `
 { 
