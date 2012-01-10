@@ -9,8 +9,36 @@ ScnEntity is something you create directly using CsCore::createResource (see CsC
 - ScnCanvasComponent: A canvas for drawing and sorting 2D sprites, lines, and other 2D geometry easily and efficiently.
 - ScnFontComponent: A child of ScnFont, used to render fonts to an ScnCanvasComponent.
 - ScnMaterialComponent: A child of ScnMaterial, used to allow multiple instances of the same material to be used on different rendering components (ScnCanvasComponent, ScnModelComponent, etc).
+- ScnModelComponent: A child on ScnModel, used to render multiple instances of the same ScnModel.
 - ScnViewComponent: Used to define a view in which the scene is rendered. Effectively the camera, and can also have ScnRenderTarget resources attached to it (WIP).
 
+Most game logic should be derived from ScnComponent and attached to an ScnEntity. You choose the order in which to attach, but remember that ScnEntity's transform may be taken by subsequent component update stages, so choose the order wisely.
 
-## Example
-Todo
+Certain components (ScnFontComponent & ScnModelComponent for example) will automatically attach any dependant components (ScnMaterialComponent for example) in the correct order relative to itself, you do not need to do this manually. If components are not attached correctly when used/updated, there will be an assertion triggered and you can break in code to find out which one is not set up correctly. 
+
+## Examples
+
+### Basic example
+
+`
+	// First create the entity.
+	ScnEntityRef Entity;
+	if( CsCore::pImpl()->createResource( "CanvasEntity_0", Entity ) )
+	{
+		GaExampleComponentRef ExampleComponent;
+		ScnCanvasComponentRef CanvasComponent;
+		ScnMaterialComponentRef MaterialComponent;
+	
+		// Create component resources.
+		CsCore::pImpl()->createResource( BcName::INVALID, ExampleComponent );
+		CsCore::pImpl()->createResource( BcName::INVALID, MaterialComponent, ScnMaterial::Default, scnSPF_DEFAULT );
+		CsCore::pImpl()->createResource( BcName::INVALID, CanvasComponent, 8192, MaterialComponent );
+
+		// Attach material and canvas component to entity.
+		Entity->attach( ExampleComponent );
+		Entity->attach( MaterialComponent );
+		Entity->attach( CanvasComponent );
+
+		// Add entity to scene.
+		ScnCore::pImpl()->addEntity( Entity );
+`
