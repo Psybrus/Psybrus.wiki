@@ -1,4 +1,6 @@
-# Overview
+# Resource Management
+
+## Overview
 
 CsCore is the core interface to the resource system, it provides the means for requesting a resource to be loaded from data, creating resources in code, finding existing resources, and also importing from raw JSON resource scripts (server builds only).
 
@@ -6,13 +8,13 @@ The main interface methods in CsCore are templated, as they require the CsResour
 
 The basic workflow is to create a JSON script to define a resource, and place this inside the "Dist/GameContent" folder. By running the ContentServer project with the working directory as "Dist", it will automatically scan for new content periodically, and reimport assets when they change (dependencies are also checked). This will pack them into the "Dist/PackedContent" folder (must exist, TODO automatically create folder, as well as "Dist/IntermediateContent") in a binary format ready for the game to load in and use.
 
-# JSON Resource scripts
+## JSON Resource scripts
 
 Instead of going into detail, examples for each resource supported will be listed. They should be saved as "name.type", as show in the parenthesis. Reason for low detail is that this will be hidden behind a GUI at some point soon.
 
 > NOTE: The code formatting is a little broken, I need to fix this so copy from the first '{' to the last '}' outside of the blocks (yeah I'm a wiki noob)
 
-## Shader (default2d.ScnShader)
+### Shader (default2d.ScnShader)
 
 `
 {
@@ -29,7 +31,8 @@ Instead of going into detail, examples for each resource supported will be liste
 }
 `
 
-## Texture (default.ScnTexture)
+### Texture (default.ScnTexture)
+
 `
 { 
 	"ScnTexture" : {
@@ -43,7 +46,7 @@ Instead of going into detail, examples for each resource supported will be liste
 `
 
 
-## Material (default.ScnMaterial)
+### Material (default.ScnMaterial)
 
 `
 { 
