@@ -27,6 +27,20 @@ Instead of going into detail, examples for each resource supported will be liste
 }
 `
 
+## Texture (ScnTexture)
+`
+{ 
+	"ScnTexture" : {
+		// Name of resource.
+		"name"		: "default",
+
+		// Source texture file.
+		"source"	: "EngineContent/TextureSource/default.png"
+	}
+}
+`
+
+
 ## Material (ScnMaterial)
 
 `
