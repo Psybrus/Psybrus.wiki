@@ -16,7 +16,7 @@ Because the resource handling is reference counted, you need to ensure that you 
 
 ## CsResource
 
-This is the base class for all resources. It contains a lot of voodoo and black magic to implement it's own RTTI mechanisms. This can be seen in CsResource.h. I won't go into much detail here unless requested.
+This is the base class for all resources. It contains a lot of voodoo and black magic to implement it's own RTTI mechanisms This can be seen in CsResource.h. I won't go into detail right now, but the implementation of any CsResource based class can be looked at in any "Scn*.h/cpp" file.
 
 ## CsResourceRef
 
