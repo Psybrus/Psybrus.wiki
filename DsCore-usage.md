@@ -20,5 +20,7 @@ The above Content, Scene and Log pages are examples of pages.
 It is possible to add new pages to the DsCore web interface for custom views (for example displaying game statistics).
 
 Adding a page:
+
 `DsCore* core = DsCore->pImpl();
+
 core->registerPage("Stats", &cmdStatistics, "Statistics");`
