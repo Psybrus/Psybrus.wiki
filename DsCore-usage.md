@@ -26,10 +26,11 @@ void DsCore::registerPage(std::string regex, std::function < void(DsParameters, 
 
 A registration made with the `display` variable set will cause it to be added to the menu at http://localhost:1337
 
-
 Adding a page:
 
 ```c++
 DsCore* core = DsCore->pImpl();
 core->registerPage("Stats", &cmdStatistics, "Statistics");
 ```
+
+**Note:** The first parameter is a regex match, as such parameters can be added to the `registerPage` call. Pages using regex should not use the display variable.
