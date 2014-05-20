@@ -1,0 +1,24 @@
+# DsCore usage
+
+## Overview
+
+DsCore is a web based system designed to assist in debugging games built in Psybrus.
+
+While a Psybrus application is running, navigate to http://localhost:1337 in order to access the web interface. The DsCore has two main systems that can be extended: Systems and Functions.
+
+By default, the DsCore web interface will have the following options visible:
+* Content - Selecting this will display all currently loaded resources in Psybrus
+* Scene - Shows a hierarchy of all entities and resources loaded in the current scene
+* Log - Loads the previous 30 items written to the Psybrus log
+
+Inside Scene and Content, links exist to allow you to further delve more in depth into resources.
+
+## Pages
+
+The above Content, Scene and Log pages are examples of pages.
+
+It is possible to add new pages to the DsCore web interface for custom views (for example displaying game statistics).
+
+Adding a page:
+`DsCore* core = DsCore->pImpl();
+core->registerPage("Stats", &cmdStatistics, "Statistics");`
