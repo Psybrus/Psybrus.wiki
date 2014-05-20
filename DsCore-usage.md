@@ -17,10 +17,16 @@ Inside Scene and Content, links exist to allow you to further delve more in dept
 
 The above Content, Scene and Log pages are examples of pages.
 
-It is possible to add new pages to the DsCore web interface for custom views (for example displaying game statistics).
+It is possible to add new pages to the DsCore web interface for custom views (for example displaying game statistics). This can be done by one of the following DsCore calls.
+
+```c++
+void DsCore::registerPage(std::string regex, std::function < void(DsParameters, BcHtmlNode&, std::string)> fn, std::string display)
+void DsCore::registerPage(std::string regex, std::function < void(DsParameters, BcHtmlNode&, std::string)> fn)
+```
 
 Adding a page:
 
-`DsCore* core = DsCore->pImpl();`
-
-`core->registerPage("Stats", &cmdStatistics, "Statistics");`
+```c++
+DsCore* core = DsCore->pImpl();
+core->registerPage("Stats", &cmdStatistics, "Statistics");
+```
