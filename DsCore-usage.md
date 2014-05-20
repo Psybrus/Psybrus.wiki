@@ -20,9 +20,12 @@ The above Content, Scene and Log pages are examples of pages.
 It is possible to add new pages to the DsCore web interface for custom views (for example displaying game statistics). This can be done by one of the following DsCore calls.
 
 ```c++
-void DsCore::registerPage(std::string regex, std::function < void(DsParameters, BcHtmlNode&, std::string)> fn, std::string display)
 void DsCore::registerPage(std::string regex, std::function < void(DsParameters, BcHtmlNode&, std::string)> fn)
+void DsCore::registerPage(std::string regex, std::function < void(DsParameters, BcHtmlNode&, std::string)> fn, std::string display)
 ```
+
+A registration made with the `display` variable set will cause it to be added to the menu at http://localhost:1337
+
 
 Adding a page:
 
