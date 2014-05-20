@@ -34,3 +34,14 @@ core->registerPage("Stats", &cmdStatistics, "Statistics");
 ```
 
 **Note:** The first parameter is a regex match, as such parameters can be added to the `registerPage` call. Pages using regex should not use the display variable.
+
+```c++
+static void cmdStatistics(DsParameters params, BcHtmlNode& Output, std::string PostContent)
+{
+
+}
+```
+
+`params` is a map that will contain any regex matches by group name. For example, the DsCore Resource regex is `"Resource/(?<Id>.*)"`. If the user navigates to `http://localhost:1337/Resource/332` then `params["Id"]` would contain `332`.
+
+`PostContent` will contain, if any, post content passed through to the web interface.
