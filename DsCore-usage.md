@@ -21,6 +21,6 @@ It is possible to add new pages to the DsCore web interface for custom views (fo
 
 Adding a page:
 
-`DsCore* core = DsCore->pImpl();
+`DsCore* core = DsCore->pImpl();`
 
-core->registerPage("Stats", &cmdStatistics, "Statistics");`
+`core->registerPage("Stats", &cmdStatistics, "Statistics");`
