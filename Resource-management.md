@@ -1,3 +1,5 @@
+OUT OF DATE NEED TO UPDATE
+
 # Resource Management
 
 ## Overview
