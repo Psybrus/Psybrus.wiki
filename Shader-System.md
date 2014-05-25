@@ -45,20 +45,20 @@ The "codetypes" property defines what code types to process the shader as. This 
 From each shader specified, currently the importer will preprocess the input shader to support a variety of different possible permutations. The different permutations are currently split into groups as follows:
 
 * Pipeline
-* * Forward Rendering (PERM_RENDER_FORWARD)
-* * Deferred Rendering (PERM_RENDER_DEFERRED)
-* * Forward Plus Rendering (PERM_RENDER_FORWARD_PLUS)
-* * Post Process Rendering (PERM_RENDER_POST_PROCESS)
+    * Forward Rendering (PERM_RENDER_FORWARD)
+    * Deferred Rendering (PERM_RENDER_DEFERRED)
+    * Forward Plus Rendering (PERM_RENDER_FORWARD_PLUS)
+    * Post Process Rendering (PERM_RENDER_POST_PROCESS)
 
 * Mesh Type
-* * Static 2D (PERM_MESH_STATIC_2D)
-* * Static 3D (PERM_MESH_STATIC_3D)
-* * Skinned 3D (PERM_MESH_SKINNED_3D)
-* * Particle 3D (PERM_MESH_PARTICLE_3D)
-* * Instanced 3D (PERM_MESH_INSTANCED_3D)
+    * Static 2D (PERM_MESH_STATIC_2D)
+    * Static 3D (PERM_MESH_STATIC_3D)
+    * Skinned 3D (PERM_MESH_SKINNED_3D)
+    * Particle 3D (PERM_MESH_PARTICLE_3D)
+    * Instanced 3D (PERM_MESH_INSTANCED_3D)
 
 * Lighting Type
-* * None (PERM_LIGHTING_NONE)
-* * Diffuse (PERM_LIGHTING_DIFFUSE)
+    * None (PERM_LIGHTING_NONE)
+    * Diffuse (PERM_LIGHTING_DIFFUSE)
 
 This is done through a combination of macros that are passed into the shader compiler to toggle different behaviours at build time. Any shader that matches a previously generated one will simply reference the original, saving memory usage and load times.
