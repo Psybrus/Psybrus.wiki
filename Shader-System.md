@@ -62,3 +62,20 @@ From each shader specified, currently the importer will preprocess the input sha
     * Diffuse (PERM_LIGHTING_DIFFUSE)
 
 This is done through a combination of macros that are passed into the shader compiler to toggle different behaviours at build time. Any shader that matches a previously generated one will simply reference the original, saving memory usage and load times.
+
+## Utility Library
+In "Psybrus/Dist/Content/Engine" is the Psybrus library for shaders. This includes all the "Psybrus*.hlsl" files. They handle all the basic mesh types we support, and lighting models allowed. Look at the source for full details on implementation.
+
+Brief example here of one of the methods that can be used to handle the different mesh types easily is `PSY_MAKE_WORLD_SPACE_VERTEX( _output, _vertex, _properties )`. This takes a variable you wish to be an output vertex, and uses the shader permutation, `_vertex`, and `_properties` to transform it into world space for the given mesh type permutation. Example of usage:
+
+```
+VS_OUTPUT vertexMain( VS_INPUT i )
+{
+    VS_OUTPUT o = (VS_OUTPUT)0;
+    float4 WorldPosition;
+    PSY_MAKE_WORLD_SPACE_VERTEX( WorldPosition, i.Position_, i );
+    o.Position_ = mul( uClipTransform, WorldPosition );
+    return o;
+}
+```
+
