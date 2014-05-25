@@ -109,7 +109,7 @@ enum eRsTextureFormat
 
 ## Formatting Conventions
 
-### Indentation.
+### Indentation
 Tabs should *always* be used for indentation up to the current scope, any additional spacing (i.e. for multi line functions) should be using spaces. This means that alignment is always correct no matter what number of spaces there are per tab in other programmers' editors.
 ```
 {
@@ -117,6 +117,15 @@ Tabs should *always* be used for indentation up to the current scope, any additi
 |-->              2.0 );
 |-->if( A == B )
 |-->{
-|-->-->return BcTrue;
+|-->-->return true;
 |-->}
+}
+```
+
+### Expression Spacing
+Expressions should be spaced out internally with a single space. This improves readability slightly at the cost of screen real estate.
+```
+float Value = ( 1.0f + 3.0f ) * 8.0f ) / 2.0f; // <-- GOOD, CORRECT WAY
+float Value = (1.0f+3.0f)*8.0f)/2.0f;          // <-- BAD, INCORRECT WAY
+
 ```
