@@ -4,7 +4,7 @@
 
 Psybrus is a bit mixed up in places, so probably need to formalise some new conventions, particularly with it using C++11 now, which introduces some new concepts (lambdas, enum class, etc).
 
-## Naming Overview
+## Naming Conventions
 
 ### Variables
 Locals, static & global.
@@ -105,4 +105,18 @@ enum eRsTextureFormat
     rsTF_RGB,
     rsTF_DXT1
 };
+```
+
+## Formatting Conventions
+
+### Indentation.
+Tabs should *always* be used for indentation up to the current scope, any additional spacing (i.e. for multi line functions) should be using spaces. This means that alignment is always correct no matter what number of spaces there are per tab in other programmers' editors.
+```
+{
+|-->callFunction( 1.0f,
+|-->              2.0 );
+|-->if( A == B )
+|-->{
+|-->-->return BcTrue;
+|-->}
 ```
