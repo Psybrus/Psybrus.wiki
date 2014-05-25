@@ -20,17 +20,17 @@ UpperCaseCamelCase with underscore suffix:
 
 ### Class Member Functions
 lowerCaseCamelCase:
-
-    int intReturningFunction();
-    void simpleFunction( int Param );
-
+```
+int intReturningFunction();
+void simpleFunction( int Param );
+```
 ### Class Name
 UpperCase with library/system scope prefix:
-
-    class BcBasicUtilityClass; // (inside Base)
-    class ReReflectionClass; // (inside Reflection)
-    class ScnSceneObject; // (inside Scene)
-    class RsBuffer; // (inside System/Render)
-    class GaConfig; // (inside Game)
-
+```
+class BcBasicUtilityClass; // (inside Base)
+class ReReflectionClass; // (inside Reflection)
+class ScnSceneObject; // (inside Scene)
+class RsBuffer; // (inside System/Render)
+class GaConfig; // (inside Game)
+```
 
