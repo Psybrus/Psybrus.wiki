@@ -7,6 +7,7 @@ Psybrus is a bit mixed up in places, so probably need to formalise some new conv
 ## Naming Overview
 
 ### Variables
+Locals, static & global.
 UpperCaseCamelCase:
 ```
 int IntName;    
@@ -34,6 +35,17 @@ Sys // System
 Evt // Event
 Rs // Render System
 Ss // Sound System
+```
+
+### Template parameters
+UPPER_CASE_UNDERSCORE_SPACED naming:
+```
+template< typename TYPE >
+void func( TYPE Type );
+
+template< typename TYPE, int NOOF_THINGIES >
+void func( TYPE Type );
+
 ```
 
 ### Class Name
