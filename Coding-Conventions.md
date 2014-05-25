@@ -25,7 +25,7 @@ int intReturningFunction();
 void simpleFunction( int Param );
 ```
 
-### Library/system prefixing.
+### Library/System Prefixing
 Should always be 2-3 characters. First capitalised, others not:
 ```
 Bc // Base code
