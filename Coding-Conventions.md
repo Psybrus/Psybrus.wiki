@@ -8,16 +8,16 @@ Psybrus is a bit mixed up in places, so probably need to formalise some new conv
 
 ### Variables
 UpperCaseCamelCase:
-
-    int IntName;    
-    float FloatName;
-
+```
+int IntName;    
+float FloatName;
+```
 ### Class Member Variables
 UpperCaseCamelCase with underscore suffix:
-
-    int IntMember_;
-    float FloatMember_;
-
+```
+int IntMember_;
+float FloatMember_;
+```
 ### Class Member Functions
 lowerCaseCamelCase:
 ```
