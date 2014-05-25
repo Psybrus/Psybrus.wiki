@@ -25,7 +25,7 @@ int intReturningFunction();
 void simpleFunction( int Param );
 ```
 ### Class Name
-UpperCase with library/system scope prefix:
+UpperCaseCamelCase with library/system scope prefix:
 ```
 class BcBasicUtilityClass; // (inside Base)
 class ReReflectionClass; // (inside Reflection)
@@ -34,3 +34,50 @@ class RsBuffer; // (inside System/Render)
 class GaConfig; // (inside Game)
 ```
 
+### Constant Values
+UPPER_CASE_UNDERSCORE_SPACED naming:
+```
+static const int NOOF_WIDGETS = 8;
+enum class BcFruit
+{
+    ORANGE,
+    APPLE,
+    BANANA
+};
+```
+
+### Enum Class Name (Preferred over standard enum)
+UpperCaseCamelCase with library/system scope prefix:
+```
+enum class BcFruitType
+{
+    ORANGE,
+    APPLE,
+    BANANA
+};
+
+enum class RsTextureFormat
+{
+    RGB,
+    DXT1
+};
+```
+
+### Enum Name (DEPRECATED, Consider using Enum Class)
+UpperCaseCamelCase with library/system scope prefix,
+and 'e' prefix.
+Values prefixed with lower case library/system scope prefix, followed by all caps of uppercased enum name. Otherwise follow constant value rules:
+```
+enum eBcFruitType
+{
+    bcFT_ORANGE,
+    bcFT_APPLE,
+    bcFT_BANANA
+};
+
+enum eRsTextureFormat
+{
+    rsTF_RGB,
+    rsTF_DXT1
+};
+```
