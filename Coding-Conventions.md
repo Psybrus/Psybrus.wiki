@@ -76,6 +76,7 @@ enum class RsTextureFormat
 ```
 
 ### Enum Name (DEPRECATED, Consider using Enum Class)
+These should not be used unless there is a good reason to not use an enum class. Enum class makes enums strongly typed, forcing explicit casting, and helps to reduces bugs from treating an enum as an int. Use standard enums with caution.
 UpperCaseCamelCase with library/system scope prefix,
 and 'e' prefix.
 Values prefixed with lower case library/system scope prefix, followed by all caps of uppercased enum name. Otherwise follow constant value rules:
