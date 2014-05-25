@@ -79,3 +79,38 @@ VS_OUTPUT vertexMain( VS_INPUT i )
 }
 ```
 
+## Preprocessor
+
+To enable different behaviours for various code types and backends, a bunch of preprocessor macros are passed to the shader upon compilation. Code type macros basically indicate HLSL or GLSL versions. Backend macros indicate what they are intended to target post-conversion (D3D11, GLSL, GLSL ES, etc). The macros passed into the shaders for these are:
+```
+PSY_CODE_TYPE
+PSY_BACKEND_TYPE
+```
+
+The value of `PSY_CODE_TYPE` will match the following accordingly:
+```
+PSY_CODE_TYPE_GLSL_150
+PSY_CODE_TYPE_GLSL_330
+PSY_CODE_TYPE_GLSL_400
+PSY_CODE_TYPE_GLSL_410
+PSY_CODE_TYPE_GLSL_420
+PSY_CODE_TYPE_GLSL_430
+PSY_CODE_TYPE_GLSL_440
+PSY_CODE_TYPE_GLSL_ES_100
+PSY_CODE_TYPE_GLSL_ES_300
+PSY_CODE_TYPE_GLSL_ES_310
+PSY_CODE_TYPE_D3D11_4_0_LEVEL_9_3
+PSY_CODE_TYPE_D3D11_4_0
+PSY_CODE_TYPE_D3D11_4_1
+PSY_CODE_TYPE_D3D11_5_0
+PSY_CODE_TYPE_D3D11_5_1
+```
+
+The value of `PSY_BACKEND_TYPE` will match the following accordingly:
+```
+PSY_BACKEND_TYPE_GLSL
+PSY_BACKEND_TYPE_GLSL_ES
+PSY_BACKEND_TYPE_D3D11
+PSY_BACKEND_TYPE_D3D12
+PSY_BACKEND_TYPE_MANTLE
+```
