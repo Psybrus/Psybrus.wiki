@@ -4,6 +4,8 @@
 
 Psybrus is a bit mixed up in places, so probably need to formalise some new conventions, particularly with it using C++11 now, which introduces some new concepts (lambdas, enum class, etc).
 
+Most of these conventions are practiced, however some have been newly introduced and solidified. Any code that does not adhere to the conventions should be corrected as we develop if we know that it isn't going to conflict with anyone else's current work. Before making a change to existing code, run it by another developer first.
+
 ## Naming Conventions
 
 ### Variables
