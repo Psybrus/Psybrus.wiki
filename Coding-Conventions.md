@@ -122,10 +122,58 @@ Tabs should *always* be used for indentation up to the current scope, any additi
 }
 ```
 
-### Expression Spacing
-Expressions should be spaced out internally with a single space. This improves readability slightly at the cost of screen real estate.
+### Braces
+Braces should be on the next line of what they are giving scope, never the same. All for/if/while statements should always use braces:
 ```
-float Value = ( 1.0f + 3.0f ) * 8.0f ) / 2.0f; // <-- GOOD, CORRECT WAY
-float Value = (1.0f+3.0f)*8.0f)/2.0f;          // <-- BAD, INCORRECT WAY
+void func()
+{
+    funcA();
+    funcB();
+    if( funcC() == 2 )
+    {
+        funcD();
+    }
 
+    while( true )
+    {
+        ++A;
+    }
+}
+```
+
+### Switch Statements
+Case statements within a switch should be on the same line as the braces within the switch scope:
+```
+switch( Error )
+{
+case AL_INVALID_NAME:
+    BcPrintf( "alBreakOnError: AL_INVALID_NAME\n" );
+    break;
+case AL_INVALID_ENUM:
+    BcPrintf( "alBreakOnError: AL_INVALID_ENUM\n" );
+    break;
+case AL_INVALID_VALUE:    
+    BcPrintf( "alBreakOnError: AL_INVALID_VALUE\n" );
+    break;
+case AL_ILLEGAL_COMMAND:  
+    BcPrintf( "alBreakOnError: AL_ILLEGAL_COMMAND\n" );
+    break;
+default:
+    BcPrintf( "alBreakOnError: Unknown error\n" );
+    break;
+}
+```
+### Expression Spacing
+Expressions should be spaced out internally with a single space. This improves readability slightly at the cost of screen real estate.=:
+```
+float Value = ( ( 1.0f + 3.0f ) * 8.0f ) / 2.0f; // <-- GOOD, CORRECT WAY
+float Value = ((1.0f+3.0f)*8.0f)/2.0f;           // <-- BAD, INCORRECT WAY
+```
+
+## for/if/while Spacing
+No space required after the keyword, only inside of the parenthesis:
+```
+for( auto Value : Array );
+while( true );
+if( Expression == Value);
 ```
