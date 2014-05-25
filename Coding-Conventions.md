@@ -24,6 +24,18 @@ lowerCaseCamelCase:
 int intReturningFunction();
 void simpleFunction( int Param );
 ```
+
+### Library/system prefixing.
+Should always be 2-3 characters. First capitalised, others not:
+```
+Bc // Base code
+Scn // Scene
+Sys // System
+Evt // Event
+Rs // Render System
+Ss // Sound System
+```
+
 ### Class Name
 UpperCaseCamelCase with library/system scope prefix:
 ```
