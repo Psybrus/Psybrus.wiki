@@ -177,5 +177,5 @@ No space required after the keyword, only inside of the parenthesis:
 ```
 for( auto Value : Array );
 while( true );
-if( Expression == Value);
+if( Expression == Value );
 ```
