@@ -24,8 +24,33 @@ Provided in the root of your game project should be ProjectGen.bat & ProjectGen.
 
 Usage example:
 
-    python PathTo/Psybrus/Scripts/ProjectGen.py --toolset windws-vs-v140
+    ./ProjectGen.sh --toolset windows-vs-v140
+
+* --toolset/-t - Toolset to generate projects for.
+
+Once ran, it will output projects to the "Projects" directory.
+If ran without specifying a toolset, it will prompt available options for current host OS.
+
 
 ## Scripts/Build.py (In game, Build.bat/Build.sh)
 
-Used to bui
+Used to build from command line. Will generate appropriate projects, then invoke the tools required to build the game and engine.
+
+Usage example:
+    ./Build.py --toolset html5-clang-asmjs --config debug
+
+* --toolset/-t - Toolset to build with.
+* --config/-c - Configuration to build (debug, release, profile, production)
+
+This will generate projects first, then build for the toolset required. Can be used to help automate the process.
+
+
+## Scripts/Deploy.py (In game, Build.bat/Build.sh)
+
+Used to deploy game. Will build, run importer, and package up the game for deployment. This tool is still a WIP, but will eventually wrap up functionality such as deploying HTML5 builds to a web service, creating a full installer for Windows, .app for OSX, and appropriate packages for Linux. Currently it will only really deal with building an APK for Android.
+
+Usage example:
+    ./Deploy.sh --toolset android-gcc-arm --config production
+
+* --toolset/-t - Toolset to deploy with.
+* --config/-c - Configuration to deploy (debug, release, profile, production)
