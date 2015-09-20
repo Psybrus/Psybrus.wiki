@@ -24,7 +24,7 @@ Provided in the root of your game project should be ProjectGen.bat & ProjectGen.
 
 Usage example:
 
-    ./ProjectGen.sh --toolset windows-vs-v140
+    ProjectGen.bat --toolset windows-vs-v140
 
 * --toolset/-t - Toolset to generate projects for.
 
@@ -37,7 +37,8 @@ If ran without specifying a toolset, it will prompt available options for curren
 Used to build from command line. Will generate appropriate projects, then invoke the tools required to build the game and engine.
 
 Usage example:
-    ./Build.py --toolset html5-clang-asmjs --config debug
+
+    ./Build.sh --toolset html5-clang-asmjs --config debug
 
 * --toolset/-t - Toolset to build with.
 * --config/-c - Configuration to build (debug, release, profile, production)
@@ -50,6 +51,7 @@ This will generate projects first, then build for the toolset required. Can be u
 Used to deploy game. Will build, run importer, and package up the game for deployment. This tool is still a WIP, but will eventually wrap up functionality such as deploying HTML5 builds to a web service, creating a full installer for Windows, .app for OSX, and appropriate packages for Linux. Currently it will only really deal with building an APK for Android.
 
 Usage example:
+    
     ./Deploy.sh --toolset android-gcc-arm --config production
 
 * --toolset/-t - Toolset to deploy with.
